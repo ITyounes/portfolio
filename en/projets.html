@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Younes Ouamrane</title>
+  <meta name="description" content="Projects and assessed practical assignments (SAÉ) from my Networks &amp; Telecommunications degree.">
+  <script src="../js/appearance.js"></script>
+  <link rel="alternate" hreflang="fr" href="../projets.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+
+  <!-- ===== NAVBAR ===== -->
+  <div class="nav-wrap">
+    <nav class="nav">
+      <a href="index.html" class="nav__logo"><span class="nav__mark" aria-hidden="true">YO</span> <span>Younes Ouamrane</span></a>
+      <ul class="nav__links" id="site-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#parcours">Education</a></li>
+        <li><a href="index.html#competences">Skills</a></li>
+        <li><a href="projets.html" class="active">Projects</a></li>
+        <li><a href="ressources.html">Courses</a></li>
+        <li class="mobile-contact"><a href="index.html#contact">Contact me</a></li>
+      </ul>
+      <a href="index.html#contact" class="btn btn--primary nav__contact">Contact me</a>
+      <div class="nav__prefs">
+        <a class="pref language" href="../projets.html?lang=fr" lang="fr" hreflang="fr" title="Voir cette page en français" aria-label="Voir cette page en français">FR</a>
+        <button class="pref theme" type="button" aria-label="Dark mode" title="Dark mode" aria-pressed="false" hidden><span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span></button>
+      </div>
+      <button class="nav__burger" type="button" aria-label="Menu" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+
+  <!-- ===== EN-TÊTE DE PAGE ===== -->
+  <header class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span>Projects</nav>
+      <span class="eyebrow">Projects</span>
+      <h1>My <span style="color:var(--accent)">projects</span></h1>
+      <p>Projects and assessed practical assignments (SAÉ) from my Networks &amp; Telecommunications degree.</p>
+    </div>
+  </header>
+
+  <!-- ===== LISTE DES PROJETS ===== -->
+  <section class="project-group" id="semestre-3"><div class="container">
+      <div class="section-head"><h2>Semester 3 applied projects</h2></div>
+      <div class="cards"><article class="card"><p class="card__category">SAÉ 3.01</p><h3>Implementing a transmission system</h3><p>Study a transmission chain from signal generation to reception.</p><a class="card__link" href="projet-sae-301.html">View project</a></article><article class="card"><p class="card__category">SAÉ 3.02</p><h3>Developing networked applications</h3><p>Design applications that exchange messages over a network.</p><a class="card__link" href="projet-sae-302.html">View project</a></article><article class="card"><p class="card__category">SAÉ 3.04-ROM</p><h3>Deploying a multi-site telephony service</h3><p>Connect multiple sites through a voice-over-IP infrastructure.</p><a class="card__link" href="projet-sae-304-rom.html">View project</a></article></div>
+    </div></section>
+  <section class="project-group"><div class="container section-head"><h2>First-year projects</h2></div>
+    <div class="container cards">
+
+      <article class="card">
+
+        <p class="card__category">Network infrastructure</p>
+          <h3>Multi-site network — SAÉ 2.01</h3>
+        <div class="tags"><span class="tag">OPNsense</span><span class="tag">VLAN</span><span class="tag">DHCP relay</span><span class="tag">FOG</span></div>
+        <p>A headquarters and branch network with segmented VLANs, DHCP relay, PXE/FOG workstation deployment, static inter-site routing and Cisco switching.</p>
+        <a href="projet-reseau.html" class="card__link">View project</a>
+      </article>
+
+      <article class="card">
+
+        <p class="card__category">Enterprise networking</p>
+          <h3>Juris Nova — enterprise network</h3>
+        <div class="tags"><span class="tag">GNS3</span><span class="tag">GLPI</span><span class="tag">Samba</span><span class="tag">7 VLANs</span></div>
+        <p>A law firm network virtualised in GNS3 with OPNsense, Cisco switches, GLPI, MariaDB and group-based access to Samba shares.</p>
+        <a href="projet-jurisnova.html" class="card__link">View project</a>
+      </article>
+
+      <article class="card">
+
+        <p class="card__category">Web development</p>
+          <h3>IPAM platform — SAÉ 2.03</h3>
+        <div class="tags"><span class="tag">PHP</span><span class="tag">PostgreSQL</span><span class="tag">IPAM</span></div>
+        <p>An IP management application for a fictional ISP (AS 65556) to allocate subnets and track its 164.166.0.0/16 address space.</p>
+        <a href="projet-ipam.html" class="card__link">View project</a>
+      </article>
+
+      <article class="card">
+
+        <p class="card__category">Cybersecurity</p>
+          <h3>Cybersecurity awareness</h3>
+        <div class="tags"><span class="tag">Cybersecurity</span><span class="tag">Video</span><span class="tag">Communication</span></div>
+        <p>A public awareness video covering phishing, password management, software updates and backups.</p>
+        <a href="projet-cyber.html" class="card__link">View project</a>
+      </article>
+
+      <article class="card">
+
+        <p class="card__category">Data processing</p>
+          <h3>CSV data processing</h3>
+        <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">Python</span><span class="tag">CSV</span></div>
+        <p>A web interface for importing, filtering and analysing CSV datasets with a Python backend.</p>
+        <a href="projet-csv.html" class="card__link">View project</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer__grid">
+      <p>© <span id="year"></span> Younes Ouamrane — Networks &amp; Telecommunications Portfolio</p>
+      <ul class="footer__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projets.html">Projects</a></li>
+        <li><a href="ressources.html">Courses</a></li>
+        <li><a href="https://github.com/ITyounes" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">↑</button>
+  <script src="../js/script.js"></script>
+</body>
+</html>

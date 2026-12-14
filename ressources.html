@@ -4,7 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ressources BUT R&T — OUAMRANE Younes</title>
-  <meta name="description" content="Toutes les ressources de première année de BUT Réseaux & Télécommunications (programme national) : R1.01 à R1.15, R2.01 à R2.14 et les SAÉ associées.">
+  <meta name="description" content="Les cours et les SAÉ de mon BUT, du premier au troisième semestre.">
+  <script src="js/appearance.js"></script>
+  <link rel="alternate" hreflang="en" href="en/ressources.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -12,162 +14,161 @@
 </head>
 <body>
 
-  <div class="bg-grid"></div>
-  <div class="bg-glow bg-glow--1"></div>
-  <div class="bg-glow bg-glow--2"></div>
 
   <!-- ===== NAVBAR ===== -->
   <div class="nav-wrap">
     <nav class="nav">
-      <a href="index.html" class="nav__logo">younes<span>@</span>rt<span>:~$</span></a>
-      <ul class="nav__links">
+      <a href="index.html" class="nav__logo"><span class="nav__mark" aria-hidden="true">YO</span> <span>Younes Ouamrane</span></a>
+      <ul class="nav__links" id="site-menu">
         <li><a href="index.html">Accueil</a></li>
         <li><a href="index.html#parcours">Parcours</a></li>
         <li><a href="index.html#competences">Compétences</a></li>
         <li><a href="projets.html">Projets</a></li>
         <li><a href="ressources.html" class="active">Ressources</a></li>
+        <li class="mobile-contact"><a href="index.html#contact">Me contacter</a></li>
       </ul>
-      <a href="index.html#contact" class="btn btn--primary">Me contacter</a>
-      <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="index.html#contact" class="btn btn--primary nav__contact">Me contacter</a>
+      <div class="nav__prefs">
+        <a class="pref language" href="en/ressources.html?lang=en" lang="en" hreflang="en" title="View this page in English" aria-label="View this page in English">EN</a>
+        <button class="pref theme" type="button" aria-label="Mode sombre" title="Mode sombre" aria-pressed="false" hidden><span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span></button>
+      </div>
+      <button class="nav__burger" type="button" aria-label="Menu" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </nav>
   </div>
 
   <!-- ===== EN-TÊTE ===== -->
   <header class="page-hero">
     <div class="container">
-      <nav class="breadcrumb reveal"><a href="index.html">Accueil</a><span class="sep">/</span>Ressources</nav>
-      <span class="eyebrow reveal">// BUT 1 — Programme national R&amp;T</span>
-      <h1 class="reveal" data-delay="1">Ressources de <span style="color:var(--accent)">première année</span></h1>
-      <p class="reveal" data-delay="2">
-        L'ensemble des ressources du programme national du BUT R&amp;T, semestre par semestre :
-        notions abordées, TP réalisés et compétences travaillées. Cliquez sur une ressource pour voir le détail.
-      </p>
+      <nav class="breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span>Ressources</nav>
+      <span class="eyebrow">BUT Réseaux &amp; Télécommunications</span>
+      <h1>Ressources de formation</h1>
+      <p>Les cours et les SAÉ de mon BUT, du premier au troisième semestre.</p><nav class="semester-nav" aria-label="Accès aux semestres"><a href="#semestre-1">Semestre 1</a><a href="#semestre-2">Semestre 2</a><a href="#semestre-3">Semestre 3</a></nav>
     </div>
   </header>
 
   <!-- ===== SEMESTRE 1 ===== -->
-  <section style="padding-top:32px">
+  <section id="semestre-1" style="padding-top:32px">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">// Semestre 1</span>
+      <div class="section-head">
+        <span class="eyebrow">Semestre 1</span>
         <h2>Ressources du semestre 1</h2>
       </div>
       <div class="cards">
 
-        <article class="card reveal">
-          <div class="card__icon">🔗</div>
+        <article class="card">
+
           <h3>R1.01 — Initiation aux réseaux informatiques</h3>
           <div class="tags"><span class="tag">TCP/IP</span><span class="tag">Adressage</span></div>
           <p>Premiers pas dans les réseaux : modèle OSI, adressage IPv4, encapsulation et échanges client/serveur.</p>
           <a href="ressource-r101.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">🏗️</div>
+        <article class="card">
+
           <h3>R1.02 — Principes et architecture des réseaux</h3>
           <div class="tags"><span class="tag">Architecture</span><span class="tag">Protocoles</span></div>
           <p>Organisation des réseaux : couches protocolaires, rôles des équipements et acheminement des données.</p>
           <a href="ressource-r102.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">🔀</div>
+        <article class="card">
+
           <h3>R1.03 — Réseaux locaux et équipements actifs</h3>
           <div class="tags"><span class="tag">Switching</span><span class="tag">VLAN</span></div>
           <p>Commutation Ethernet : configuration de switches, VLANs de base et architecture d'un LAN d'entreprise.</p>
           <a href="ressource-r103.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon">⚡</div>
+        <article class="card">
+
           <h3>R1.04 — Fondamentaux des systèmes électroniques</h3>
           <div class="tags"><span class="tag">Électronique</span><span class="tag">Circuits</span></div>
           <p>Bases de l'électronique appliquée aux télécoms : composants, lois fondamentales et mesures au laboratoire.</p>
           <a href="ressource-r104.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">🧵</div>
+        <article class="card">
+
           <h3>R1.05 — Supports de transmission pour les réseaux</h3>
           <div class="tags"><span class="tag">Cuivre Cat6a</span><span class="tag">Fibre OM3</span></div>
           <p>Médias de transmission : câblage cuivre, fibre optique, connectique et caractérisation des liens.</p>
           <a href="ressource-r105.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">⌨️</div>
+        <article class="card">
+
           <h3>R1.06 — Architecture des systèmes numériques</h3>
           <div class="tags"><span class="tag">Binaire</span><span class="tag">Logique</span></div>
           <p>Représentation de l'information : numération binaire/hexadécimale, logique combinatoire et architecture machine.</p>
           <a href="ressource-r106.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon">🐍</div>
+        <article class="card">
+
           <h3>R1.07 — Fondamentaux de la programmation</h3>
           <div class="tags"><span class="tag">Python</span><span class="tag">Algo</span></div>
           <p>Premiers programmes en Python : variables, boucles, fonctions et résolution de problèmes algorithmiques.</p>
           <a href="ressource-r107.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">🐧</div>
+        <article class="card">
+
           <h3>R1.08 — Bases des systèmes d'exploitation</h3>
           <div class="tags"><span class="tag">Linux</span><span class="tag">Shell</span></div>
           <p>Découverte de Linux : arborescence, commandes essentielles, gestion des fichiers et des droits.</p>
           <a href="ressource-r108.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">🌍</div>
+        <article class="card">
+
           <h3>R1.09 — Introduction aux technologies Web</h3>
           <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
           <p>Création de pages web : structure HTML, mise en forme CSS et bonnes pratiques d'intégration.</p>
           <a href="ressource-r109.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon">🇬🇧</div>
+        <article class="card">
+
           <h3>R1.10 — Anglais technique 1</h3>
           <div class="tags"><span class="tag">Anglais</span><span class="tag">Vocabulaire IT</span></div>
           <p>Anglais appliqué aux réseaux et à l'informatique : vocabulaire technique, compréhension et expression.</p>
           <a href="ressource-r110.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">🗣️</div>
+        <article class="card">
+
           <h3>R1.11 — Expression, Culture, Communication Pro.</h3>
           <div class="tags"><span class="tag">Communication</span><span class="tag">Savoir-être</span></div>
           <p>Introduction à la communication et au savoir-être professionnels : écrits, oraux et posture en entreprise.</p>
           <a href="ressource-r111.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">🧭</div>
+        <article class="card">
+
           <h3>R1.12 — Projet Personnel et Professionnel</h3>
           <div class="tags"><span class="tag">PPP</span><span class="tag">Orientation</span></div>
-          <p>Construction du projet professionnel : découverte des métiers R&amp;T, CV et démarche d'alternance.</p>
+          <p>Construction du projet professionnel : découverte des métiers R&amp;T, rédaction du CV et préparation des candidatures.</p>
           <a href="ressource-r112.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon">📐</div>
+        <article class="card">
+
           <h3>R1.13 — Mathématiques du signal</h3>
           <div class="tags"><span class="tag">Trigonométrie</span><span class="tag">Fonctions</span></div>
           <p>Outils mathématiques pour le signal : fonctions usuelles, trigonométrie et nombres complexes.</p>
           <a href="ressource-r113.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">➗</div>
+        <article class="card">
+
           <h3>R1.14 — Mathématiques des transmissions</h3>
           <div class="tags"><span class="tag">Calcul</span><span class="tag">Logarithmes</span></div>
           <p>Mathématiques appliquées aux transmissions : puissances, décibels, logarithmes et calculs de bilans.</p>
           <a href="ressource-r114.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">📋</div>
+        <article class="card">
+
           <h3>R1.15 — Gestion de projet 1</h3>
           <div class="tags"><span class="tag">Organisation</span><span class="tag">Planification</span></div>
           <p>Maîtriser les bases de l'organisation du travail : planification, répartition des tâches et suivi de projet.</p>
@@ -177,7 +178,7 @@
       </div>
 
       <!-- SAÉ du semestre 1 -->
-      <div style="margin-top:56px" class="reveal">
+      <div style="margin-top:56px">
         <h3 style="margin-bottom:16px">SAÉ du semestre 1</h3>
         <div class="table-wrap">
           <table>
@@ -199,120 +200,120 @@
   </section>
 
   <!-- ===== SEMESTRE 2 ===== -->
-  <section style="padding-top:0">
+  <section id="semestre-2" style="padding-top:0">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">// Semestre 2</span>
+      <div class="section-head">
+        <span class="eyebrow">Semestre 2</span>
         <h2>Ressources du semestre 2</h2>
       </div>
       <div class="cards">
 
-        <article class="card reveal">
-          <div class="card__icon">🌐</div>
+        <article class="card">
+
           <h3>R2.01 — Technologies de l'Internet</h3>
           <div class="tags"><span class="tag">Routage</span><span class="tag">IP</span></div>
           <p>Fonctionnement de l'Internet : routage IP, interconnexion de réseaux et protocoles de la couche réseau.</p>
           <a href="ressource-r201.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">📦</div>
+        <article class="card">
+
           <h3>R2.02 — Administration système &amp; virtualisation</h3>
           <div class="tags"><span class="tag">Linux</span><span class="tag">VM</span></div>
           <p>Administration avancée de systèmes : gestion des services, utilisateurs et fondamentaux de la virtualisation.</p>
           <a href="ressource-r202.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">🖥️</div>
+        <article class="card">
+
           <h3>R2.03 — Bases des services réseaux</h3>
           <div class="tags"><span class="tag">DHCP</span><span class="tag">SSH</span><span class="tag">Apache</span><span class="tag">FTP</span></div>
           <p>Installation et configuration de services réseau sur Linux : DHCP, accès distant SSH/SCP, web et FTP.</p>
           <a href="ressource-r203.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon">📞</div>
+        <article class="card">
+
           <h3>R2.04 — Initiation à la téléphonie d'entreprise</h3>
           <div class="tags"><span class="tag">VoIP</span><span class="tag">SIP</span></div>
           <p>Découverte de la téléphonie sur IP : protocoles SIP/RTP, autocommutateurs et déploiement de postes.</p>
           <a href="ressource-r204.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">📡</div>
+        <article class="card">
+
           <h3>R2.05 — Signaux et systèmes pour les transmissions</h3>
           <div class="tags"><span class="tag">AM/FM</span><span class="tag">Modulation</span></div>
           <p>Modulation analogique AM/FM, chaînes de transmission et caractérisation des systèmes.</p>
           <a href="ressource-r205.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">🎛️</div>
+        <article class="card">
+
           <h3>R2.06 — Numérisation de l'information</h3>
           <div class="tags"><span class="tag">Échantillonnage</span><span class="tag">CAN/CNA</span></div>
           <p>Du signal analogique au numérique : échantillonnage, quantification et conversion CAN/CNA.</p>
           <a href="ressource-r206.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon">🗃️</div>
+        <article class="card">
+
           <h3>R2.07 — Sources de données</h3>
           <div class="tags"><span class="tag">SQL</span><span class="tag">BDD</span></div>
           <p>Bases de données relationnelles : modélisation, langage SQL et interrogation de données.</p>
           <a href="ressource-r207.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">📊</div>
+        <article class="card">
+
           <h3>R2.08 — Analyse et traitement de données structurées</h3>
           <div class="tags"><span class="tag">Python</span><span class="tag">CSV</span></div>
           <p>Exploitation de jeux de données : parsing, filtrage, agrégation et restitution des résultats.</p>
           <a href="ressource-r208.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">💾</div>
+        <article class="card">
+
           <h3>R2.09 — Initiation au développement Web</h3>
           <div class="tags"><span class="tag">PHP</span><span class="tag">PostgreSQL</span></div>
           <p>Applications web dynamiques : PHP connecté à PostgreSQL, formulaires et annuaire de contacts.</p>
           <a href="ressource-r209.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon">🇬🇧</div>
+        <article class="card">
+
           <h3>R2.10 — Anglais technique 2</h3>
           <div class="tags"><span class="tag">Anglais</span><span class="tag">Documentation</span></div>
           <p>Approfondissement de l'anglais professionnel : documentation technique et présentation orale.</p>
           <a href="ressource-r210.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">🗣️</div>
+        <article class="card">
+
           <h3>R2.11 — Expression, Culture, Communication Pro.</h3>
           <div class="tags"><span class="tag">Communication</span><span class="tag">Techniques</span></div>
           <p>Renforcement des techniques de communication : argumentation, écrits professionnels et prise de parole.</p>
           <a href="ressource-r211.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="2">
-          <div class="card__icon">🧭</div>
+        <article class="card">
+
           <h3>R2.12 — Projet Personnel et Professionnel</h3>
-          <div class="tags"><span class="tag">PPP</span><span class="tag">Alternance</span></div>
-          <p>Poursuite du projet professionnel : candidatures, entretiens et préparation à l'alternance.</p>
+          <div class="tags"><span class="tag">PPP</span><span class="tag">Candidatures</span></div>
+          <p>Préparation des candidatures et entraînement aux entretiens pour les métiers des réseaux.</p>
           <a href="ressource-r212.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon">🔢</div>
+        <article class="card">
+
           <h3>R2.13 — Mathématiques des systèmes numériques</h3>
           <div class="tags"><span class="tag">Matrices</span><span class="tag">Suites</span></div>
           <p>Outils mathématiques pour le numérique : calcul matriciel, suites et applications aux systèmes.</p>
           <a href="ressource-r213.html" class="card__link">Voir la ressource</a>
         </article>
 
-        <article class="card reveal" data-delay="1">
-          <div class="card__icon">📈</div>
+        <article class="card">
+
           <h3>R2.14 — Analyse des signaux</h3>
           <div class="tags"><span class="tag">Fourier</span><span class="tag">Spectre</span></div>
           <p>Analyse spectrale des signaux : décomposition en série de Fourier, spectre et bande passante.</p>
@@ -322,7 +323,7 @@
       </div>
 
       <!-- SAÉ du semestre 2 -->
-      <div style="margin-top:56px" class="reveal">
+      <div style="margin-top:56px">
         <h3 style="margin-bottom:16px">SAÉ du semestre 2</h3>
         <div class="table-wrap">
           <table>
@@ -343,6 +344,26 @@
   </section>
 
   <!-- ===== FOOTER ===== -->
+  <section id="semestre-3" style="padding-top:0">
+    <div class="container">
+      <div class="section-head"><h2>Ressources du semestre 3</h2></div>
+      <div class="cards"><article class="card"><p class="card__category">R3.01</p><h3>Réseaux de campus</h3><p>Organiser le réseau local de plusieurs bâtiments autour de VLAN et de liaisons redondantes.</p><a class="card__link" href="ressource-r301.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.02</p><h3>Réseaux d’opérateurs</h3><p>Étudier comment un opérateur relie ses clients à son cœur de réseau et à d’autres opérateurs.</p><a class="card__link" href="ressource-r302.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.03</p><h3>Services réseaux avancés</h3><p>Comprendre les dépendances entre les services qui permettent aux postes d’utiliser le réseau.</p><a class="card__link" href="ressource-r303.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.04</p><h3>Services d’annuaire</h3><p>Comprendre comment un annuaire centralise les comptes, les groupes et les informations sur les utilisateurs.</p><a class="card__link" href="ressource-r304.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.05</p><h3>Chaînes de transmission numériques</h3><p>Suivre les étapes qui transforment une suite de bits en signal, puis en données reçues.</p><a class="card__link" href="ressource-r305.html">Voir la ressource</a></article><article class="card"><h3>Propagation</h3><p>Étudier l’évolution d’une onde entre l’émetteur et le récepteur.</p><a class="card__link" href="ressource-propagation.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.07</p><h3>Réseaux d’accès</h3><p>Étudier le raccordement des abonnés au réseau d’un opérateur.</p><a class="card__link" href="ressource-r307.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.08</p><h3>Consolidation de la programmation</h3><p>Structurer un programme en fonctions et vérifier son comportement sur plusieurs jeux de données.</p><a class="card__link" href="ressource-r308.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.09</p><h3>Programmation événementielle</h3><p>Organiser une application autour des événements qu’elle reçoit.</p><a class="card__link" href="ressource-r309.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.10</p><h3>Gestion d’un système de bases de données</h3><p>Étudier l’administration d’une base de données, des droits d’accès aux sauvegardes.</p><a class="card__link" href="ressource-r310.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.14</p><h3>Analyse de Fourier</h3><p>Relier la forme temporelle d’un signal à ses composantes fréquentielles.</p><a class="card__link" href="ressource-r314.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.15</p><h3>Gestion de projet 2</h3><p>Planifier les tâches d’un projet technique et suivre les dépendances entre livrables.</p><a class="card__link" href="ressource-r315.html">Voir la ressource</a></article><article class="card"><p class="card__category">R3.ROMCYB.16</p><h3>Téléphonie</h3><p>Étudier la signalisation, le transport de la voix et le rôle de l’autocommutateur IP.</p><a class="card__link" href="ressource-romcyb16.html">Voir la ressource</a></article></div>
+      <p class="semester-reference">Ressource associée du semestre 2 · <a href="ressource-r208.html">R2.08 — Analyse et traitement des données</a></p>
+      <div style="margin-top:56px">
+        <h3 id="sae-semestre-3" style="margin-bottom:16px">SAÉ du semestre 3</h3>
+        <div class="table-wrap">
+          <table aria-labelledby="sae-semestre-3">
+            <thead><tr><th scope="col">SAÉ</th><th scope="col">Intitulé</th><th scope="col">Ce que j&#x27;ai produit</th></tr></thead>
+            <tbody>
+              <tr><td>SAÉ 3.01</td><td><a href="projet-sae-301.html">Mettre en œuvre un système de transmission</a></td><td>En cours de réalisation</td></tr>
+              <tr><td>SAÉ 3.02</td><td><a href="projet-sae-302.html">Développer des applications communicantes</a></td><td>En cours de réalisation</td></tr>
+              <tr><td>SAÉ 3.04-ROM</td><td><a href="projet-sae-304-rom.html">Déployer un service de téléphonie multi-sites</a></td><td>En cours de réalisation</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
   <footer>
     <div class="container footer__grid">
       <p>© <span id="year"></span> Younes Ouamrane — Portfolio BUT R&amp;T</p>
